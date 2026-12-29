@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 10:26",
+ "generated": "2026-12-29 13:37",
  "source": "Seeding_List.xlsx (partial export, batches 26-0825\u20130092, merged additively) + germination days from Traceability workbook (Batches!BA) + all other batches carried forward unchanged",
  "batches": {
   "26-0045": {
@@ -30686,16 +30686,16 @@
   },
   "26-1387": {
    "batch_number": "26-1387",
-   "variety": "FjellStar",
+   "variety": "Pensacola (3 Seed)",
    "crop": "Babyleaf",
-   "type": "Babyleaf Crispy Green",
-   "trays": 0,
-   "seed_requirement": null,
-   "planned_seeding_date": "2026-12-11",
-   "tp1": "2026-12-22",
+   "type": "Bablyleaf Romaine",
+   "trays": 32,
+   "seed_requirement": 8960,
+   "planned_seeding_date": "2026-12-14",
+   "tp1": "2026-12-25",
    "tp2": null,
    "harvest": "2027-01-09",
-   "tables": 0
+   "tables": 3
   },
   "26-1388": {
    "batch_number": "26-1388",
@@ -30741,13 +30741,13 @@
    "variety": "Rabello Baby",
    "crop": "Babyleaf",
    "type": "Babyleaf Romaine",
-   "trays": 118,
-   "seed_requirement": 99120,
+   "trays": 86,
+   "seed_requirement": 72240,
    "planned_seeding_date": "2026-12-14",
    "tp1": "2026-12-25",
    "tp2": null,
    "harvest": "2027-01-09",
-   "tables": 10
+   "tables": 7
   },
   "26-1392": {
    "batch_number": "26-1392",
@@ -30808,10 +30808,10 @@
    "type": "Babyleaf Romaine",
    "trays": 118,
    "seed_requirement": 99120,
-   "planned_seeding_date": "2026-12-16",
-   "tp1": "2026-12-27",
+   "planned_seeding_date": "2026-12-17",
+   "tp1": "2026-12-28",
    "tp2": null,
-   "harvest": "2027-01-11",
+   "harvest": "2027-01-12",
    "tables": 10
   },
   "26-1397": {
@@ -31040,143 +31040,143 @@
    "variety": "Rabello Baby",
    "crop": "Babyleaf",
    "type": "Babyleaf Romaine",
-   "trays": 118,
-   "seed_requirement": 99120,
+   "trays": 98,
+   "seed_requirement": 82320,
    "planned_seeding_date": "2026-12-26",
    "tp1": "2027-01-06",
    "tp2": null,
    "harvest": "2027-01-21",
-   "tables": 10
+   "tables": 8
   },
   "26-1415": {
    "batch_number": "26-1415",
    "variety": "Crispyano",
    "crop": "Babyleaf",
    "type": "Babyleaf Crispy Green",
-   "trays": 608,
-   "seed_requirement": 170240,
+   "trays": 530,
+   "seed_requirement": 148400,
    "planned_seeding_date": "2026-12-28",
    "tp1": "2027-01-08",
    "tp2": null,
    "harvest": "2027-01-26",
-   "tables": 48
+   "tables": 42
   },
   "26-1416": {
    "batch_number": "26-1416",
    "variety": "Sungari",
    "crop": "Babyleaf",
    "type": "Babyleaf Crispy Red",
-   "trays": 170,
-   "seed_requirement": 47600,
+   "trays": 150,
+   "seed_requirement": 42000,
    "planned_seeding_date": "2026-12-28",
    "tp1": "2027-01-08",
    "tp2": null,
    "harvest": "2027-01-26",
-   "tables": 14
+   "tables": 12
   },
   "26-1417": {
    "batch_number": "26-1417",
    "variety": "Rabello Baby",
    "crop": "Babyleaf",
    "type": "Babyleaf Romaine",
-   "trays": 118,
-   "seed_requirement": 99120,
+   "trays": 98,
+   "seed_requirement": 82320,
    "planned_seeding_date": "2026-12-28",
    "tp1": "2027-01-08",
    "tp2": null,
    "harvest": "2027-01-23",
-   "tables": 10
+   "tables": 8
   },
   "26-1418": {
    "batch_number": "26-1418",
    "variety": "Crispyano",
    "crop": "Babyleaf",
    "type": "Babyleaf Crispy Green",
-   "trays": 608,
-   "seed_requirement": 170240,
+   "trays": 0,
+   "seed_requirement": null,
    "planned_seeding_date": "2026-12-28",
    "tp1": "2027-01-08",
    "tp2": null,
    "harvest": "2027-01-26",
-   "tables": 48
+   "tables": 0
   },
   "26-1419": {
    "batch_number": "26-1419",
    "variety": "Sungari",
    "crop": "Babyleaf",
    "type": "Babyleaf Crispy Red",
-   "trays": 170,
-   "seed_requirement": 47600,
+   "trays": 0,
+   "seed_requirement": null,
    "planned_seeding_date": "2026-12-28",
    "tp1": "2027-01-08",
    "tp2": null,
    "harvest": "2027-01-26",
-   "tables": 14
+   "tables": 0
   },
   "26-1420": {
    "batch_number": "26-1420",
    "variety": "Crispyano",
    "crop": "Babyleaf",
    "type": "Babyleaf Crispy Green",
-   "trays": 608,
-   "seed_requirement": 170240,
+   "trays": 530,
+   "seed_requirement": 148400,
    "planned_seeding_date": "2026-12-30",
    "tp1": "2027-01-10",
    "tp2": null,
    "harvest": "2027-01-28",
-   "tables": 48
+   "tables": 42
   },
   "26-1421": {
    "batch_number": "26-1421",
    "variety": "Sungari",
    "crop": "Babyleaf",
    "type": "Babyleaf Crispy Red",
-   "trays": 170,
-   "seed_requirement": 47600,
+   "trays": 150,
+   "seed_requirement": 42000,
    "planned_seeding_date": "2026-12-30",
    "tp1": "2027-01-10",
    "tp2": null,
    "harvest": "2027-01-28",
-   "tables": 14
+   "tables": 12
   },
   "26-1422": {
    "batch_number": "26-1422",
    "variety": "Rabello Baby",
    "crop": "Babyleaf",
    "type": "Babyleaf Romaine",
-   "trays": 118,
-   "seed_requirement": 99120,
+   "trays": 98,
+   "seed_requirement": 82320,
    "planned_seeding_date": "2026-12-30",
    "tp1": "2027-01-10",
    "tp2": null,
    "harvest": "2027-01-25",
-   "tables": 10
+   "tables": 8
   },
   "26-1423": {
    "batch_number": "26-1423",
    "variety": "Crispyano",
    "crop": "Babyleaf",
    "type": "Babyleaf Crispy Green",
-   "trays": 608,
-   "seed_requirement": 170240,
+   "trays": 530,
+   "seed_requirement": 148400,
    "planned_seeding_date": "2026-12-31",
    "tp1": "2027-01-11",
    "tp2": null,
    "harvest": "2027-01-29",
-   "tables": 48
+   "tables": 42
   },
   "26-1424": {
    "batch_number": "26-1424",
    "variety": "Sungari",
    "crop": "Babyleaf",
    "type": "Babyleaf Crispy Red",
-   "trays": 170,
-   "seed_requirement": 47600,
+   "trays": 150,
+   "seed_requirement": 42000,
    "planned_seeding_date": "2026-12-31",
    "tp1": "2027-01-11",
    "tp2": null,
    "harvest": "2027-01-29",
-   "tables": 14
+   "tables": 12
   },
   "26-1425": {
    "batch_number": "26-1425",
@@ -31547,39 +31547,39 @@
    "variety": "Crispyano",
    "crop": "Babyleaf",
    "type": "Babyleaf Crispy Green",
-   "trays": 608,
-   "seed_requirement": 170240,
-   "planned_seeding_date": "2026-01-02",
-   "tp1": "2026-01-13",
+   "trays": 530,
+   "seed_requirement": 148400,
+   "planned_seeding_date": "2027-01-02",
+   "tp1": "2027-01-13",
    "tp2": null,
-   "harvest": "2026-01-31",
-   "tables": 48
+   "harvest": "2027-01-31",
+   "tables": 42
   },
   "27-0002": {
    "batch_number": "27-0002",
    "variety": "Sungari",
    "crop": "Babyleaf",
    "type": "Babyleaf Crispy Red",
-   "trays": 170,
-   "seed_requirement": 47600,
-   "planned_seeding_date": "2026-01-02",
-   "tp1": "2026-01-13",
+   "trays": 150,
+   "seed_requirement": 42000,
+   "planned_seeding_date": "2027-01-02",
+   "tp1": "2027-01-13",
    "tp2": null,
-   "harvest": "2026-01-31",
-   "tables": 14
+   "harvest": "2027-01-31",
+   "tables": 12
   },
   "27-0003": {
    "batch_number": "27-0003",
    "variety": "Rabello Baby",
    "crop": "Babyleaf",
    "type": "Babyleaf Romaine",
-   "trays": 118,
-   "seed_requirement": 99120,
-   "planned_seeding_date": "2026-01-02",
-   "tp1": "2026-01-13",
+   "trays": 98,
+   "seed_requirement": 82320,
+   "planned_seeding_date": "2027-01-02",
+   "tp1": "2027-01-13",
    "tp2": null,
-   "harvest": "2026-01-28",
-   "tables": 10
+   "harvest": "2027-01-28",
+   "tables": 8
   },
   "27-0004": {
    "batch_number": "27-0004",
