@@ -143,6 +143,16 @@
     margin-bottom:20px;
   }
   .pill-row .status-pill{margin-bottom:0;}
+  .pond-pill{
+    display:inline-block;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:0.3px;
+    padding:6px 12px;
+    border-radius:999px;
+    background:rgba(20,120,90,0.12);
+    color:#0f6b4f;
+  }
   .age-pill{
     display:inline-block;
     font-size:12px;
@@ -304,6 +314,7 @@
     <div class="pill-row">
       <div id="status" class="status-pill">—</div>
       <div id="age-pill" class="age-pill" style="display:none;"></div>
+      <div id="pond-pill" class="pond-pill" style="display:none;"></div>
     </div>
 
     <div class="timeline" id="timeline"></div>
@@ -517,6 +528,42 @@ async function init(){
     }
   } else {
     agePill.style.display = 'none';
+  }
+
+  // ---- Days on pond, calculated fresh every time the label is scanned ----
+  // Uses the recorded transplant date when there is one; otherwise the planned TP1 date (marked "planned").
+  // Stops counting once harvest has started.
+  const pondPill = document.getElementById('pond-pill');
+  pondPill.style.display = 'none';
+  let pondStart = null, pondPlanned = false;
+  if(rec.transplant_actual && isDateStr(rec.transplant_actual.date)){
+    pondStart = new Date(rec.transplant_actual.date);
+  } else if(isDateStr(rec.tp1)){
+    pondStart = new Date(rec.tp1);
+    pondPlanned = true;
+  }
+  if(pondStart){
+    pondStart.setHours(0,0,0,0);
+    const tag = pondPlanned ? ' (planned)' : '';
+    const plural = n => n === 1 ? '' : 's';
+    const hv = rec.harvest_actual && isDateStr(rec.harvest_actual.first_harvest)
+      ? new Date(rec.harvest_actual.first_harvest) : null;
+    if(hv){ hv.setHours(0,0,0,0); }
+    if(hv && hv <= today){
+      const n = Math.round((hv - pondStart) / 86400000);
+      if(n >= 0){
+        pondPill.textContent = `${n} day${plural(n)} on pond before harvest`;
+        pondPill.style.display = 'inline-block';
+      }
+    } else {
+      const n = Math.round((today - pondStart) / 86400000);
+      if(n >= 0){
+        pondPill.textContent = `${n} day${plural(n)} on pond${tag}`;
+      } else {
+        pondPill.textContent = `To pond in ${-n} day${plural(-n)}${tag}`;
+      }
+      pondPill.style.display = 'inline-block';
+    }
   }
 
   // ---- Recorded (actual) data, when available ----
